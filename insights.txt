@@ -1,0 +1,9 @@
+Total transactions: 1133
+Total revenue: 37508.88
+Top products by revenue:
+        coffee_name     sum
+              Latte 9009.14
+Americano with Milk 8601.94
+         Cappuccino 7333.14
+          Americano 4644.54
+      Hot Chocolate 2778.48
